@@ -1,6 +1,127 @@
-### Health Insurance Premium Prediction
-Developed a **Health Insurance Premium Prediction** model to estimate insurance charges based on customer characteristics such as **age, BMI, number of children, sex, smoking status, and region**. Performed **data exploration, preprocessing, categorical encoding, and feature transformation** to prepare the dataset for machine learning. The data was split into **70% training and 30% testing** sets.
+# 🏥 Health Insurance Premium Prediction
 
-Built and compared three **Linear Regression models** using progressively larger feature sets: **Model 1 – Age**, which used only age as the predictor and achieved an **R² score of 0.097**; **Model 2 – Age + BMI**, which used age and BMI to improve predictive capability; and **Model 3 – All Features**, which used **age, BMI, number of children, sex, smoking status, and region** to provide a more comprehensive prediction of insurance charges.
+## 📌 Project Overview
 
-Used **Statsmodels** to analyze the **statistical relationships and significance of customer characteristics** in relation to insurance charges. The comparison demonstrated that **age alone has limited predictive power**, while incorporating additional demographic and lifestyle features improved the model's ability to predict insurance charges.
+Developed a **Health Insurance Premium Prediction** model to estimate insurance charges based on customer characteristics such as age, BMI, number of children, sex, smoking status, and region.
+
+Performed data exploration, preprocessing, categorical encoding, and feature transformation to prepare the dataset for machine learning.
+
+The dataset was divided into **70% training data and 30% testing data**.
+
+## 🎯 Project Objectives
+
+- Analyze health insurance customer data.
+- Understand the factors influencing insurance charges.
+- Build and compare three Linear Regression models.
+- Evaluate model performance.
+- Analyze statistical relationships using Statsmodels.
+- Predict insurance charges based on customer characteristics.
+
+## 🔄 Project Workflow
+
+```mermaid
+flowchart TD
+    A["1. Dataset Loading"] --> B["2. Data Overview"]
+    B --> C["3. Exploratory Data Analysis (EDA)"]
+    C --> D["4. Data Preprocessing"]
+    D --> E["5. Feature Selection"]
+    E --> F["6. Train-Test Split (70:30)"]
+    F --> G["7. Linear Regression Models"]
+
+    G --> H["Model 1: Age"]
+    G --> I["Model 2: Age + BMI"]
+    G --> J["Model 3: All Features"]
+
+    H --> K["8. Model Evaluation"]
+    I --> K
+    J --> K
+
+    K --> L["9. Prediction & Conclusion"]
+```
+
+## 📊 Dataset Overview
+
+The model uses the following customer characteristics:
+
+| Feature | Description |
+|---|---|
+| Age | Customer age |
+| BMI | Body Mass Index |
+| Children | Number of children |
+| Sex | Customer sex |
+| Smoker | Smoking status |
+| Region | Customer region |
+| Charges | Health insurance charges (target variable) |
+
+## ⚙️ Data Preprocessing
+
+- Data exploration and inspection
+- Categorical encoding
+- Feature transformation
+- Preparation of input features and target variable
+- Train-test split (70:30)
+
+## 🤖 Model Development
+
+Three Linear Regression models were developed and compared using progressively larger feature sets.
+
+### Model 1 – Age
+
+- Input feature: Age
+- R² Score: **0.097**
+
+### Model 2 – Age + BMI
+
+- Input features: Age and BMI
+- Objective: Examine the predictive contribution of BMI along with age.
+
+### Model 3 – All Features
+
+- Input features:
+  - Age
+  - BMI
+  - Number of children
+  - Sex
+  - Smoking status
+  - Region
+- Objective: Evaluate insurance charge prediction using all selected customer characteristics.
+
+## 📈 Model Evaluation
+
+The three models were compared to understand the predictive contribution of different customer characteristics.
+
+**Evaluation and analysis:**
+- R² Score
+- Statistical relationship analysis
+- Feature significance using Statsmodels
+
+| Model | Features | R² Score |
+|---|---|---|
+| Model 1 | Age | 0.097 |
+| Model 2 | Age + BMI | Not provided |
+| Model 3 | All Features | Not provided |
+
+## 🔍 Statistical Analysis
+
+Used **Statsmodels** to analyze statistical relationships and the significance of customer characteristics in relation to insurance charges.
+
+## 💡 Key Findings
+
+- Age alone has limited predictive power.
+- Additional customer characteristics provide more information for prediction.
+- Demographic and lifestyle features are important to examine when estimating insurance charges.
+- Comparing different feature combinations helps understand model performance.
+
+## 🛠️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Statsmodels
+- Matplotlib
+- Seaborn
+
+
+
+
