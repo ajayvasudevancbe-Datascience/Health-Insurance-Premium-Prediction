@@ -19,25 +19,54 @@ The dataset was divided into **70% training data and 30% testing data**.
 
 ## 🔄 Project Workflow
 
-```mermaid
-flowchart TD
-    A["1. Dataset Loading"] --> B["2. Data Overview"]
-    B --> C["3. Exploratory Data Analysis (EDA)"]
-    C --> D["4. Data Preprocessing"]
-    D --> E["5. Feature Selection"]
-    E --> F["6. Train-Test Split (70:30)"]
-    F --> G["7. Linear Regression Models"]
-
-    G --> H["Model 1: Age"]
-    G --> I["Model 2: Age + BMI"]
-    G --> J["Model 3: All Features"]
-
-    H --> K["8. Model Evaluation"]
-    I --> K
-    J --> K
-
-    K --> L["9. Prediction & Conclusion"]
-```
+          ╭──────────────────────────╮
+          │   1. Dataset Loading     │
+          ╰────────────┬─────────────╯
+                       ↓
+          ╭──────────────────────────╮
+          │    2. Data Overview      │
+          ╰────────────┬─────────────╯
+                       ↓
+          ╭──────────────────────────╮
+          │  3. Exploratory Data     │
+          │       Analysis (EDA)     │
+          ╰────────────┬─────────────╯
+                       ↓
+          ╭──────────────────────────╮
+          │  4. Data Preprocessing   │
+          ╰────────────┬─────────────╯
+                       ↓
+          ╭──────────────────────────╮
+          │   5. Feature Selection   │
+          ╰────────────┬─────────────╯
+                       ↓
+          ╭──────────────────────────╮
+          │  6. Train-Test Split     │
+          │         (70:30)          │
+          ╰────────────┬─────────────╯
+                       ↓
+          ╭──────────────────────────╮
+          │ 7. Linear Regression     │
+          │        Models            │
+          ╰────────────┬─────────────╯
+                       │
+             ┌─────────┼─────────┐
+             ↓         ↓         ↓
+       ╭──────────╮ ╭──────────╮ ╭──────────╮
+       │ Model 1  │ │ Model 2  │ │ Model 3  │
+       │   Age    │ │Age + BMI │ │   All    │
+       │          │ │          │ │ Features │
+       ╰────┬─────╯ ╰────┬─────╯ ╰────┬─────╯
+            └────────────┼────────────┘
+                         ↓
+          ╭──────────────────────────╮
+          │   8. Model Evaluation    │
+          ╰────────────┬─────────────╯
+                       ↓
+          ╭──────────────────────────╮
+          │ 9. Prediction &          │
+          │       Conclusion         │
+          ╰──────────────────────────╯
 
 ## 📊 Dataset Overview
 
